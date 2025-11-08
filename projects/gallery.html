@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galerie</title>
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    body { font-family: "Poppins", sans-serif; background:#f8f9fb; margin:0; padding:2rem; }
+    .gallery-wrap { max-width:1000px; margin:0 auto; }
+    .gallery-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+      gap:12px;
+    }
+    .thumb{
+      position:relative;
+      overflow:hidden;
+      border-radius:10px;
+      background:#eee;
+      cursor:pointer;
+    }
+    .thumb img{
+      width:100%;
+      height:140px;
+      object-fit:cover;
+      display:block;
+      transition:transform .25s;
+    }
+    .thumb:hover img{ transform:scale(1.05); }
+
+    /* Lightbox simple */
+    .lightbox{
+      position:fixed; inset:0; display:flex; align-items:center; justify-content:center;
+      background:rgba(0,0,0,0.7); padding:20px; z-index:1000; visibility:hidden; opacity:0;
+      transition:opacity .2s;
+    }
+    .lightbox.open{ visibility:visible; opacity:1; }
+    .lightbox img{ max-width:90%; max-height:85vh; border-radius:8px; box-shadow:0 8px 30px rgba(0,0,0,0.4); }
+    .lightbox .close{
+      position:absolute; top:18px; right:22px; color:white; font-size:1.6rem; background:none; border:none; cursor:pointer;
+    }
+
+    .caption { text-align:center; margin-top:10px; color:#444; font-size:0.95rem; }
+  </style>
+</head>
+<body>
+  <div class="gallery-wrap container">
+    <h2>Galerie d'images</h2>
+    <p class="caption">Clique sur une image pour l'agrandir.</p>
+
+    <div id="gallery" class="gallery-grid" aria-live="polite"></div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-hidden="true">
+    <button class="close" aria-label="Fermer" onclick="closeLightbox()">✕</button>
+    <img id="lightboxImg" src="" alt="Agrandissement" />
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>

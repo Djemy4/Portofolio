@@ -1,0 +1,202 @@
+/* === Styles de base === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f8f9fb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === Header === */
+.site-header {
+  background: linear-gradient(135deg, #ff9ec4, #ff69b4);
+  color: white;
+  text-align: center;
+  padding: 3rem 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.site-header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  opacity: 0.9;
+}
+
+/* === Conteneur global === */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* === Sections === */
+section {
+  margin-bottom: 3rem;
+}
+
+h2 {
+  color: #ff69b4;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #ffd1e0;
+  display: inline-block;
+  padding-bottom: 0.3rem;
+}
+
+/* === Projets === */
+.grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 0.5rem;
+  color: #ff69b4;
+}
+
+.card p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* === Boutons === */
+.btn {
+  background: #ff69b4;
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #e0589f;
+}
+
+/* === Contact === */
+.contact a {
+  color: #ff69b4;
+  text-decoration: none;
+}
+
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* === Footer === */
+.site-footer {
+  background-color: #ff69b4;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  margin-top: 3rem;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.header-photo {
+  width: 80px;        /* tu peux ajuster la taille */
+  height: 80px;
+  border-radius: 50%; /* rend l'image ronde */
+  object-fit: cover;  /* garde les proportions */
+  border: 2px solid #ff69b4; /* optionnel : joli contour rose */
+}
+
+.header-text h1 {
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.header-text .subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: #555;
+}
+
+
+.shop {
+  padding: 2rem;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.shop h2 {
+  margin-bottom: 1rem;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.product {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 180px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.product:hover {
+  transform: scale(1.05);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.product button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  border: none;
+  background: #ff69b4;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.product h3 {
+  margin: 0.5rem 0 0.2rem;
+}
+
+.product p {
+  margin: 0;
+  font-weight: bold;
+}
+
+.cart-info {
+  margin-top: 1rem;
+  font-weight: bold;
+}

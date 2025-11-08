@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Djemila — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+  <div class="container header-content">
+    <img src="assets/Djemi_04.PNG" alt="Photo de Djemila" class="header-photo" />
+    <div class="header-text">
+      <h1>Djemila Sandza</h1>
+      <p class="subtitle">Développeuse web • HTML • CSS • Python • En apprentissage JavaScript</p>
+    </div>
+  </div>
+</header>
+
+
+  <main class="container">
+    <section class="about">
+      <h2>À propos</h2>
+      <p>Je suis une développeuse web passionnée par l’apprentissage et les défis. J’utilise principalement HTML, CSS et Python, et je continue à m’exercer sur d’autres langages. Je parle couramment anglais et j’ai des bases en mandarin.</p>
+    </section>
+
+    <section class="projects">
+      <h2>Projets</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Calculatrice JS</h3>
+          <p>Une petite calculatrice pour montrer mes premières manipulations JS.</p>
+          <a href="projects/calculator.html" class="btn">Voir</a>
+        </article>
+
+        <article class="card">
+          <h3>Todo List</h3>
+          <p>Application simple pour gérer des tâches (localStorage).</p>
+          <a href="projects/todo.html" class="btn">Voir</a>
+        </article>
+
+        <article class="card">
+          <h3>Galerie d’images</h3>
+          <p>Une galerie responsive pour présenter des images ou produits.</p>
+          <a href="projects/gallery.html" class="btn">Voir</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="shop">
+  <h2>Mini-Boutique</h2>
+  <div class="products">
+    <div class="product">
+      <img src="assets/produit1.jpg" alt="Produit 1">
+      <h3>Produit 1</h3>
+      <p>1500f</p>
+      <button class="add-to-cart">Ajouter au panier</button>
+    </div>
+    <div class="product">
+      <img src="assets/produit2.jpg" alt="Produit 2">
+      <h3>Produit 2</h3>
+      <p>50,000f</p>
+      <button class="add-to-cart">Ajouter au panier</button>
+    </div>
+    <div class="product">
+      <img src="assets/produit3.jpg" alt="Produit 3">
+      <h3>Produit 3</h3>
+      <p>500,000f</p>
+      <button class="add-to-cart">Ajouter au panier</button>
+    </div>
+  </div>
+  <p class="cart-info">Panier : <span id="cart-count">0</span> articles</p>
+</section>
+
+
+    <section class="contact">
+      <h2>Contact</h2>
+      <p>Email : <a href="mailto:ton.email@example.com">sandzadjemila45@gmail.com</a></p>
+      <p>GitHub : <a href="https://github.com/toncompte" target="_blank">github.com/sandzadjemila45@gmail.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Djemila Sandza — Portfolio</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+  <script src="shop.js"></script>
+</body>
+</html>
